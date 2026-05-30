@@ -1,0 +1,222 @@
+{
+  "scenario_id": "roadmap_mlops_save",
+  "mode": "live",
+  "success": true,
+  "final_answer": "MLOps added to month 4 of your data science roadmap and saved. The updated activities include: Experiment tracking with MLflow, Model registry basics, CI for training pipelines, and Deploy to staging. The roadmap slug is priya-ds-2026.",
+  "final_message": "MLOps added to month 4 of your data science roadmap and saved. The updated activities include: Experiment tracking with MLflow, Model registry basics, CI for training pipelines, and Deploy to staging. The roadmap slug is priya-ds-2026.",
+  "roadmap_updated": true,
+  "slug": "priya-ds-2026",
+  "steps": [
+    {
+      "step_index": 0,
+      "tokens_used": 695,
+      "token_budget": 3500,
+      "context_included": [
+        "system_prompt",
+        "user_message",
+        "history_0_user",
+        "history_1_assistant",
+        "history_4_user",
+        "history_5_assistant",
+        "history_2_user",
+        "history_3_assistant"
+      ],
+      "context_evicted": [],
+      "context_decisions": [
+        {
+          "reason": "Deprioritized history_2_user: contains off-topic content (noise pattern detected)",
+          "block": "history_2_user"
+        },
+        {
+          "reason": "Deprioritized history_3_assistant: contains off-topic content (noise pattern detected)",
+          "block": "history_3_assistant"
+        }
+      ],
+      "action": {
+        "type": "tool_call",
+        "tool": "get_user_profile",
+        "arguments": {},
+        "result_summary": "Success: {\"user_id\":\"usr_8842\",\"name\":\"Priya Sharma\",\"goal_track\":\"data_science\",\"active_roadmap_id\":\"rdmp_9f2a\",\"roadmap_slug\":\"priya-ds-2026\",\"graduation_yea..."
+      }
+    },
+    {
+      "step_index": 1,
+      "tokens_used": 789,
+      "token_budget": 3500,
+      "context_included": [
+        "system_prompt",
+        "user_message",
+        "tool_result_0",
+        "tool_result_1",
+        "history_0_user",
+        "history_1_assistant",
+        "history_4_user",
+        "history_5_assistant",
+        "history_2_user",
+        "history_3_assistant"
+      ],
+      "context_evicted": [],
+      "context_decisions": [
+        {
+          "reason": "Deprioritized history_2_user: contains off-topic content (noise pattern detected)",
+          "block": "history_2_user"
+        },
+        {
+          "reason": "Deprioritized history_3_assistant: contains off-topic content (noise pattern detected)",
+          "block": "history_3_assistant"
+        }
+      ],
+      "action": {
+        "type": "tool_call",
+        "tool": "get_roadmap",
+        "arguments": {
+          "roadmap_id": "rdmp_9f2a"
+        },
+        "result_summary": "Success: {\"id\":\"rdmp_9f2a\",\"slug\":\"priya-ds-2026\",\"title\":\"6-month Data Science Path\",\"months\":[{\"month\":1,\"title\":\"Python & data basics\",\"activities\":[\"python..."
+      }
+    },
+    {
+      "step_index": 2,
+      "tokens_used": 949,
+      "token_budget": 3500,
+      "context_included": [
+        "system_prompt",
+        "user_message",
+        "tool_result_0",
+        "tool_result_1",
+        "tool_result_2",
+        "tool_result_3",
+        "history_0_user",
+        "history_1_assistant",
+        "history_4_user",
+        "history_5_assistant",
+        "history_2_user",
+        "history_3_assistant"
+      ],
+      "context_evicted": [],
+      "context_decisions": [
+        {
+          "reason": "Compacted tool_result_3: roadmap JSON summarized to save tokens",
+          "block": "tool_result_3"
+        },
+        {
+          "reason": "Deprioritized history_2_user: contains off-topic content (noise pattern detected)",
+          "block": "history_2_user"
+        },
+        {
+          "reason": "Deprioritized history_3_assistant: contains off-topic content (noise pattern detected)",
+          "block": "history_3_assistant"
+        }
+      ],
+      "action": {
+        "type": "tool_call",
+        "tool": "search_kb",
+        "arguments": {
+          "query": "mlops month 4"
+        },
+        "result_summary": "Success: [{\"id\":\"mlops_month4\",\"keywords\":[\"mlops\",\"month 4\",\"deployment\",\"mlflow\"],\"estimated_tokens\":120,\"text\":\"MLOps for month 4: experiment tracking with ..."
+      }
+    },
+    {
+      "step_index": 3,
+      "tokens_used": 1094,
+      "token_budget": 3500,
+      "context_included": [
+        "system_prompt",
+        "user_message",
+        "tool_result_0",
+        "tool_result_1",
+        "tool_result_2",
+        "tool_result_3",
+        "tool_result_4",
+        "tool_result_5",
+        "history_0_user",
+        "history_1_assistant",
+        "history_4_user",
+        "history_5_assistant",
+        "history_2_user",
+        "history_3_assistant"
+      ],
+      "context_evicted": [],
+      "context_decisions": [
+        {
+          "reason": "Compacted tool_result_3: roadmap JSON summarized to save tokens",
+          "block": "tool_result_3"
+        },
+        {
+          "reason": "Deprioritized history_2_user: contains off-topic content (noise pattern detected)",
+          "block": "history_2_user"
+        },
+        {
+          "reason": "Deprioritized history_3_assistant: contains off-topic content (noise pattern detected)",
+          "block": "history_3_assistant"
+        }
+      ],
+      "action": {
+        "type": "tool_call",
+        "tool": "update_roadmap_month",
+        "arguments": {
+          "roadmap_id": "rdmp_9f2a",
+          "month": 4,
+          "title": "Model tuning & ensembles",
+          "activities": [
+            "Experiment tracking with MLflow",
+            "Model registry basics",
+            "CI for training pipelines",
+            "Deploy to staging"
+          ],
+          "confirmed": true
+        },
+        "result_summary": "Success: {\"message\":\"Month 4 updated successfully\",\"updated_month\":{\"month\":4,\"title\":\"Model tuning & ensembles\",\"activities\":[\"Experiment tracking with MLflow..."
+      }
+    },
+    {
+      "step_index": 4,
+      "tokens_used": 1222,
+      "token_budget": 3500,
+      "context_included": [
+        "system_prompt",
+        "user_message",
+        "tool_result_0",
+        "tool_result_1",
+        "tool_result_2",
+        "tool_result_3",
+        "tool_result_4",
+        "tool_result_5",
+        "tool_result_6",
+        "tool_result_7",
+        "history_0_user",
+        "history_1_assistant",
+        "history_4_user",
+        "history_5_assistant",
+        "history_2_user",
+        "history_3_assistant"
+      ],
+      "context_evicted": [],
+      "context_decisions": [
+        {
+          "reason": "Compacted tool_result_3: roadmap JSON summarized to save tokens",
+          "block": "tool_result_3"
+        },
+        {
+          "reason": "Deprioritized history_2_user: contains off-topic content (noise pattern detected)",
+          "block": "history_2_user"
+        },
+        {
+          "reason": "Deprioritized history_3_assistant: contains off-topic content (noise pattern detected)",
+          "block": "history_3_assistant"
+        }
+      ],
+      "action": {
+        "type": "finish",
+        "tool": "finish",
+        "arguments": {
+          "message": "MLOps added to month 4 of your data science roadmap and saved. The updated activities include: Experiment tracking with MLflow, Model registry basics, CI for training pipelines, and Deploy to staging. The roadmap slug is priya-ds-2026."
+        },
+        "result_summary": "Finished: MLOps added to month 4 of your data science roadmap and saved. The updated activities include: Exper"
+      }
+    }
+  ],
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini"
+}
